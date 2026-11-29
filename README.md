@@ -2,14 +2,14 @@
 
 Practical guides for Bemis Tech clients, starting with everyday WordPress website tasks.
 
-**[Open Field Manual](Home.md)**
+**[Open Field Manual Wiki](https://github.com/bemistech/field-manual/wiki)**
 
 ## WordPress guides
 
-- [Log in to WordPress](Log-in-to-WordPress.md)
-- [Edit an existing page](Edit-an-existing-page.md)
-- [Create a page or post](Create-a-page-or-post.md)
-- [Add and replace images](Add-and-replace-images.md)
-- [Restore a revision](Restore-a-revision.md)
+- [Log in to WordPress](https://github.com/bemistech/field-manual/wiki/Log-in-to-WordPress)
+- [Edit an existing page](https://github.com/bemistech/field-manual/wiki/Edit-an-existing-page)
+- [Create a page or post](https://github.com/bemistech/field-manual/wiki/Create-a-page-or-post)
+- [Add and replace images](https://github.com/bemistech/field-manual/wiki/Add-and-replace-images)
+- [Restore a revision](https://github.com/bemistech/field-manual/wiki/Restore-a-revision)
 
 These guides cover the WordPress block editor. Follow your site handoff instructions for page builders or site-specific fields.
